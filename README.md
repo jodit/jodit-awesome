@@ -59,7 +59,13 @@
 - **NPM:** [@jodit/image-editor](https://www.npmjs.com/package/@jodit/image-editor)
 - **Repository:** [jodit-image-editor](https://github.com/jodit/jodit-image-editor)
 - **Landing and docs:** [Jodit Image Editor](https://xdsoft.net/jodit/image-editor/)
-  
+
+### Plandalf for Jodit
+
+- **Description:** Adds a toolbar menu for placing a buy button, an inline checkout or a deadline timer in your content. A server helper turns the saved HTML into the published page. Needs a Plandalf account, free for the first $2k in sales.
+- **Repository:** [jodit-plandalf](https://github.com/plandalf/jodit-plandalf)
+- **Guide:** [Plandalf for Jodit](https://plandalf.com/docs/frameworks/jodit)
+
 ## Backends
 
 ### Jodit PHP Connector
